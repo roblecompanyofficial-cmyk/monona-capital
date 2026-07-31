@@ -1,0 +1,8 @@
+name = "monona-capital"
+compatibility_date = "2026-07-31"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "monona-capital-db"
+database_id = "8a28057c-f4bd-43de-9b14-ede7dc395c98"

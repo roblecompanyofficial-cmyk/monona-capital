@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_cool_down" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body style="background-color: #ffffff;">
+    <div style="display: flex; justify-content: flex-end; align-items: center; height: 10vh; position: fixed;top: 0;left: 0;width: 100%;z-index: 1000;">
+    <nav style="display: flex; justify-content: space-evenly; width: 80%;" class="topnav">
+        <div class="navlink" style="width: 15vw;"><a href="/">Monona Capital</a></div>
+        <div style="width: 20vw; height: 10vh;"></div>
+        <div class="navlink"><a href="/signup/">Sign Up</a></div>
+        <div class="navlink"><a href="/aboutus/">About Us</a></div>
+        <div class="navlink"><a href="/contact/">Contact</a></div>
+        <div class="navlink" style="color: rgb(80, 79, 79);">Login</div>
+        
+    </nav>
+    </div>   
+
+    <div style="width: 100%; justify-content: center; display: flex; position: relative; z-index: 1;">
+        <section style="width: 70%;">
+            <h1 style="font-weight: normal; font-size: 5em; padding-top: 10vh;">About Us</h1>
+
+            <section class="abt_us_spacer"></section>
+
+            <div style="width: 100%; height: 10vh; justify-content: right; display: flex; align-items: center;">
+                <section class="box fade-heading">
+                    <p>Monona Capital was created on July 2026</p>
+                </section>
+            </div>
+            
+            <div style="display: flex; justify-content: center; align-items: center; width: 100%;">
+                <span class="material-symbols-outlined" style="font-weight: bold; font-size: 4em; margin-top: 5vh;">arrow_cool_down</span>
+            </div>
+            <section class="abt_us_spacer"></section>
+
+            <div style="width: 100%; height: 10vh; justify-content: left; display: flex; align-items: center;">
+                <section class="box fade-heading">
+                    <p>It was created to give you an easy oppurtunity for investing</p>
+                </section>
+            </div>
+            <section class="abt_us_spacer"></section>
+
+            <div style="width: 100%; height: 10vh; justify-content: right; display: flex; align-items: center;">
+                <section class="box fade-heading">
+                    <p>We saw how corperations purposefully limit your gain</p>
+                </section>
+            </div>
+            <section class="abt_us_spacer"></section>
+
+            <div style="width: 100%; height: 10vh; justify-content: left; display: flex; align-items: center;">
+                <section class="box fade-heading">
+                    <p>We take a less corrupt approach,</p>
+                </section>
+            </div>
+            <section class="abt_us_spacer"></section>
+
+            <div style="width: 100%; height: 10vh; justify-content: right; display: flex; align-items: center;">
+                <section class="box fade-heading">
+                    <p>allowing for your investment to be higher than the average savings account</p>
+                </section>
+            </div>
+
+        </section>
+    </div>
+
+    
+
+    <!-- footer  -->
+    <section style="width: 100%; height: 20vh; justify-content: center; display: flex; align-items: center;">
+        <h1>Monona Capital</h1>
+    </section>
+    <section style="width: 100%; height: 20vh; justify-content: center; display: flex; align-items: center; font-size: .6em;">
+        <h1 style="color: blue;"><u>Terms and Services (interesting read)</u> · <u>Example</u> · <u>Example</u> · <u>Example</u></h1>
+    </section>
+
+
+    <div class="flashlight" id="flashlight">
+    <img
+      class="bottom-image"
+      src="/assets/aboutus_bg_blind.png"
+      alt=""
+    >
+
+    <img
+      class="top-image"
+      src="/assets/aboutus_bg_light.png"
+      alt=""
+    >
+    </div>
+
+    <script>
+        const flashlight = document.getElementById("flashlight");
+
+        window.addEventListener("pointermove", event => {
+            const bounds = flashlight.getBoundingClientRect();
+
+            const x = event.clientX - bounds.left;
+            const y = event.clientY - bounds.top;
+
+            flashlight.style.setProperty("--mouse-x", `${x}px`);
+            flashlight.style.setProperty("--mouse-y", `${y}px`);
+        });
+    </script>
+
+    <script>
+        document.querySelectorAll(".fade-heading").forEach((heading) => {
+
+        const observer = new IntersectionObserver(([entry]) => {
+            if (entry.isIntersecting) {
+                heading.classList.add("visible");
+                observer.unobserve(heading); // Animate only once
+            }
+        }, {
+            threshold: 0.4
+        });
+
+        observer.observe(heading);
+
+        });
+    </script>
+</body>
+</html>

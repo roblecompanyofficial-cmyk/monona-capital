@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=info" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/scripts.js" defer></script>
+</head>
+<body style="background-color: #ffffff;">
+    <div style="display: flex; justify-content: flex-end; align-items: center; height: 10vh; position: fixed;top: 0;left: 0;width: 100%;z-index: 1000;">
+    <nav style="display: flex; justify-content: space-evenly; width: 80%;" class="topnav">
+        <div class="navlink" style="width: 15vw;"><a href="/">Monona Capital</a></div>
+        <div style="width: 20vw; height: 10vh;"></div>
+        <div class="navlink"><a href="/signup/">Sign Up</a></div>
+        <div class="navlink"><a href="/aboutus/">About Us</a></div>
+        <div class="navlink"><a href="/contact/">Contact</a></div>
+        <div class="navlink" style="color: rgb(80, 79, 79);">Login</div>
+        
+    </nav>
+    </div>
+    <section style="width: 100%; height: 10vh;"></section>
+    <section class="content" style="height: 20vh;">
+        <div class="text" style="color: black; font-size: 3em;">
+           Sign Up
+        </div>
+    </section>
+
+
+    <section style="width: 100%; height: 10vh;"></section>
+ 
+    
+
+    <div style="width: 100%; height: 100vh; justify-content: center; display: flex;">
+        
+        <section style="width: 55%;">
+            <form id="signup-form">
+            <p style="font-size: .9em; color: #474747; white-space: pre;"><span class="material-symbols-outlined">info</span> This is just a form of interest. The actual form will be sent to you later.</p>
+            <hr>
+            <h1>Your Experience</h1>
+
+            <div class="input_container">
+                <label for="investment">Investment Experience: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+                
+                <select name="investment" style="font-family: 'DM Sans', sans-serif; width: 25vw;" required id="experience">
+                    <option value="none" selected>None</option>
+                    <option value="1-2-years">1-2 Years</option>
+                    <option value="3-9-years">3-9 Years</option>
+                    <option value="10-plus-years">10+</option>
+                </select>
+            </div>
+            <section style="width: 100%; height: 5vh;"></section>
+            
+
+            <div class="input_container">
+                <label for="investment">Your Trading Goal:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+                
+                <select name="investment" style="font-family: 'DM Sans', sans-serif; width: 25vw;" required id="goal">
+                    <option value="speculative" selected>Speculative</option>
+                    <option value="hedging">Hedging</option>
+                    <option value="income">Income</option>
+                    <option value="aggressive">Aggressive</option>
+                </select>
+            </div>
+
+            <section style="width: 100%; height: 5vh;"></section>
+            <hr>
+            <h1>You</h1>
+            <div class="input_container">
+            <label for="investment">Your Income&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        
+            <select name="investment" style="font-family: 'DM Sans', sans-serif; width: 25vw;" required id="salary">
+                <option value="0-10000" selected>$0 - $10,000</option>
+                <option value="10001-50000">$10,001 - $50,000</option>
+                <option value="50001-100000">$50,001 - $100,000</option>
+                <option value="50001-100000">$100,001 - $500,000</option>
+                <option value="500000-plus">$500,000+</option>
+            </select>
+            </div>
+            <section style="width: 100%; height: 5vh;"></section>
+
+            <div class="text_input_container">
+            <label for="investment">Your Age: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        
+            <input name="investment" style="font-family: 'DM Sans', sans-serif; width: 2vw;" minlength="1" required id="age">
+            </input>
+            </div>
+            <section style="width: 100%; height: 5vh;"></section>
+            
+            <div class="input_container">
+            <label for="investment">Money Investing&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        
+            <select name="investment" style="font-family: 'DM Sans', sans-serif; width: 25vw;" required id="investing">
+                <option value="0-10000" selected>$0 - $10,000</option>
+                <option value="10001-50000">$10,001 - $50,000</option>
+                <option value="50001-100000">$50,001 - $100,000</option>
+                <option value="50001-100000">$100,001 - $500,000</option>
+                <option value="500000-plus">$500,000+</option>
+            </select>
+            </div>
+
+            <section style="width: 100%; height: 5vh;"></section>
+
+            <div class="text_input_container" style="width: 29vw;">
+            <label for="investment">Your Name: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        
+            <input name="investment" style="font-family: 'DM Sans', sans-serif; width: 15vw;" required id="name">
+            </input>
+            </div>
+            <section style="width: 100%; height: 5vh;"></section>
+
+            <div class="text_input_container" style="width: 29vw;">
+            <label for="investment">Email: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        
+            <input name="investment" style="font-family: 'DM Sans', sans-serif; width: 15vw;" required id="email">
+            </input>
+            </div>
+            <section style="width: 100%; height: 5vh;"></section>
+
+            <section style="width: 100%; height: 10vh; justify-content: space-evenly; display: flex; align-items: center; padding-top: 7vh;">
+                <button type="submit"
+                class="scramble-button"
+                data-normal="Submit Form"
+                data-hover="> > > > > >">
+                Submit Form
+                </button>
+            </section>
+            <p id="signup-message" role="status"></p>
+            </form>
+        </section>
+    </div>
+
+    <section style="width: 100%; height: 25vh;"></section>
+    <footer>
+        <section style="width: 100%; height: 20vh; justify-content: center; display: flex; align-items: center;">
+            <h1 style="font-weight: lighter;">Monona Capital</h1>
+        </section>
+
+        <section style="width: 100%; height: 20vh; justify-content: center; display: flex; align-items: center; font-size: .6em;">
+            <h1 style="color: blue; white-space: pre;"><u><a href="/assets/Monona%20Capital%20Client%20Relationship%20Summary.pdf" target="_blank">Client Processes</a> (interesting read)</u>     ·     <u><a href="/assets/Monona%20Capital%20Client%20Processes.pdf" target="_blank">Client Relations Summary</a></u>     ·     <u><a href="/assets/Monona%20Capital%20Terms%20of%20Service.pdf" target="_blank">TOS</a></u>     ·     <u><a href="/aboutus/">About Us</a></u></h1>
+        </section>
+        <section style="width: 100%; height: 20vh; justify-content: center; display: flex; align-items: center; font-size: .6em;">
+            <h1 style="color: rgb(0, 0, 0); white-space: pre;">support@mononacapital.com     ·     Racine, WI     ·     Monona</h1>
+        </section>
+    </footer>
+
+</body>
+</html>
